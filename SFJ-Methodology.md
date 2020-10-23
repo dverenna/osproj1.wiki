@@ -1,5 +1,6 @@
- SJF Meothodology:
+ SJF Methodology:
   Scenarios 1-3:
+    
     Process:            Arrival Time:               Service Time:             Memory Requirements:      Priority:
        P1                     0                          8                           4GB                  3
        P2                     0                          4                           2GB                  1
