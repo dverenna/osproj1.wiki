@@ -1,15 +1,18 @@
 For this project we have four Processors (P1, P2, P3, and P4) and 40 processes which vary in runtime that need to be scheduled/executed.
 The project can be broken down into smaller parts, the scheduler, the processes, and the processors. The majority of the project is based on the scheduler.
 
-Scheduler:
-  We are able to pick from First-Come, First-Served scheduling, Shortest-Job scheduling, Shortest-Reamining-Time-First scheduling,
+**Scheduler:**
+
+  We are able to pick from First-Come, First-Served scheduling, Shortest-Job scheduling, Shortest-Remaining-Time-First scheduling,
   Round Robin scheduling, Machine Learning scheduling, and Multi Level Feedback scheduling.
   We have decided to go with Shortest-Remaining-Time-First scheduler and the shortest-Job scheduler.
   We are trying to make the shortest amount of wait time possible for each process that needs to be executed.
   With a smaller wait time, we believe the turnaround time will also be smaller then the other scheduling algorithms.
-  The goal of the Scheduler is to assign processes to the ready queue which will make for the shortest turnaround time, system turnaround time, and waiting time. 
+  The goal of the Scheduler is to assign processes to the ready queue which will make for the shortest turnaround time, system turnaround time, and 
+  waiting time. 
 
-Processors:
+**Processors:**
+
   There are four processors, P1-P4, and there are four scenarios for the four processors.
 
     1.
@@ -45,7 +48,8 @@ Processors:
         The difference with this scenario is the processes arrive sequentially, so we are unaware of the processes that have
         not arrived yet. In the other scenarios we are aware of all 40 processes that must be executed, in this scenario we are not.
 
-Processes:
+**Processes:**
+
   There are 40 total processes that need to be scheduler and executed.
   Each process has a service time and a memory requirement.
   
