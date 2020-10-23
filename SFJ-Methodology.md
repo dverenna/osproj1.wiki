@@ -1,4 +1,5 @@
  # SJF Methodology:
+
   **Scenarios 1-3:**
     
      Process:            Arrival Time:               Service Time:             Memory Requirements:      Priority:
