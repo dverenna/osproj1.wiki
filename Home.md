@@ -4,7 +4,7 @@ The project can be broken down into smaller parts, the scheduler, the processes,
 **Scheduler:**
 
   We are able to pick from First-Come, First-Served scheduling, Shortest-Job scheduling, Shortest-Remaining-Time-First scheduling,
-  Round Robin scheduling, Machine Learning scheduling, and Multi Level Feedback scheduling.
+  Round Robin scheduling, Multi Level scheduling, and Multi Level Feedback scheduling.
   We have decided to go with Shortest-Remaining-Time-First scheduler and the shortest-Job scheduler.
   We are trying to make the shortest amount of wait time possible for each process that needs to be executed.
   With a smaller wait time, we believe the turnaround time will also be smaller then the other scheduling algorithms.
