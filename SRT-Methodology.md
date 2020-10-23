@@ -69,7 +69,8 @@
        
           
 
-Justification:
+**Justification:**
+
   We chose the shortest remaining time scheduling algorithm because of the turnaround time advantage over the other algorithms.
 If we are able to know how long each process takes, which is the case for three of the four scenarios, we are obviously able
 to execute the process with the shortest burst time. In the fourth scenario, it is relatively safe to assume that we will have more
