@@ -73,3 +73,5 @@ pick the shortest process of the 40 processes. We are hopeful that this will mak
 this algorithm has drawbacks, which is the lack of account for processor speed and processor memory capacity. This could be a problem and could 
 cause the average turnaround time and the wait time for each process to take longer than expected. We are thinking about working around this 
 by creating priority's within the algorithm. 
+
+
