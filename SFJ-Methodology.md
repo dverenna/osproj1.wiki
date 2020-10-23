@@ -1,7 +1,7 @@
  SJF Methodology:
   Scenarios 1-3:
     
-    Process:            Arrival Time:               Service Time:             Memory Requirements:      Priority:
+     Process:            Arrival Time:               Service Time:             Memory Requirements:      Priority:
        P1                     0                          8                           4GB                  3
        P2                     0                          4                           2GB                  1
        P3                     0                          9                           5GB                  4
@@ -54,7 +54,7 @@
        Each processor will have the same speed and same memory capacity.
        The algorithm will look like this:
        
-       P3 will be scheduled and exectued at time 2.
+       P3 will be scheduled and executed time 2.
        P3 will be executed until completion, since we are not stopping once a process has been chosen.
        Once P3 has been executed, P1, P2, and P4 will be ready to schedule at time = 9.
        P2 will be scheduled next, since it has the shortest service time and it will run until completion.
