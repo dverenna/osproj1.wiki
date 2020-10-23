@@ -1,5 +1,5 @@
- SJF Methodology:
-  Scenarios 1-3:
+ # SJF Methodology:
+  **Scenarios 1-3:**
     
      Process:            Arrival Time:               Service Time:             Memory Requirements:      Priority:
        P1                     0                          8                           4GB                  3
@@ -42,7 +42,7 @@
          The third process to be scheduled would be P1, and it would run until completion.
          The fourth process to be scheduled would be P3, and it would run until completion.
           
-  Scenario 4:
+  **Scenario 4:**
   
       Process:            Arrival Time:               Service Time:             Memory Requirements:    
        P1                     6                          8                           4GB                  
