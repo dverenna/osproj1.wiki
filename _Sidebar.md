@@ -1,10 +1,10 @@
-# [Home] (Home)
+# [Home](Home)
 # Testing
 
-  [Simulator] (Simulator)
+  [Simulator](Simulator)
 
-  [SJF Methodology] (SJF Methodology)
+  [SJF Methodology](SJF Methodology)
 
-  [SRT Methodology] (SRT Methodology)
+  [SRT Methodology](SRT Methodology)
 
-# [Results] (Results)
+# [Results](Results)
