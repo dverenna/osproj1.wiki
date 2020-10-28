@@ -3,8 +3,8 @@
 
   [Simulator](Simulator)
 
-  [SJF Methodology](SJF Methodology)
+  [SFJ Methodology](SFJ-Methodology)
 
-  [SRT Methodology](SRT Methodology)
+  [SRT Methodology](SRT-Methodology)
 
 # [Results](Results)
