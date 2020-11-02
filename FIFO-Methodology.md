@@ -69,3 +69,9 @@
        P1 will be scheduled and executed last, at time = 10.67 seconds and will run until completion, the turnaround time would be 7.33 seconds.
        Time = 13.33 seconds
        There are no more processes to run, so the scheduler will shut down.
+
+
+ **Justification**
+        We have decided to use FIFO, since it is the simplest to code and it works well with processes that have long service time. Since our service 
+        time range is between 10 * 10^6 cycles to 10 * 10^12 cycles, this is a fairly large service time range. FIFO seemed appropriate to us for this 
+        reason.
