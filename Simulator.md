@@ -1,4 +1,4 @@
-****Overview:
+Overview:
 
 Data Storage components:
     FIFO:
@@ -89,7 +89,12 @@ Data Storage components:
             We also created getters/setters which made the processes mutable. Once we needed data updated in our process we would use 
             one of a setter. 
 
-****Pieces of Functionality:
+Pieces of Functionality:
+    There are two main pieces of functionality, which are our two algorithms for the schedulers, FIFO and SJF.
+        FIFO:
+             
+
+        SJF:
 Code Organization:
     Our code is organized in three large pieces FIFO, menu, and SJF.
         FIFO:
