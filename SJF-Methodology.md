@@ -34,15 +34,15 @@
           A simple example of this would be to have our four processors execute in the four different processor speeds.
           The scheduler would produce a similar outcome to below:
           
-         The first process to be scheduled would be P2, and it would be executed in the first processor and the turnaround time would be 2 seconds.
-         Time = 2 seconds.
-         The second process to be scheduled would be P4, and it would be executed in the second processor and the turnaround time would be 4.5 seconds.
-         Time = 4.5 seconds.
-         The third process to be scheduled would be P1, and it would be executed in the third processor and the turnaround time would be 7.17 seconds.
-         Time = 7.17 seconds.
-         The fourth process to be scheduled would be P3, and it would be executed in the fourth processor and the turnaround time would be 8.29 seconds.
-         Time = 8.29 seconds
-         There are no more processes left to schedule, so our scheduler shuts down.
+          The first process to be scheduled would be P2, and it would be executed in the first processor and the turnaround time would be 2 seconds.
+          Time = 2 seconds.
+          The second process to be scheduled would be P4, and it would be executed in the second processor and the turnaround time would be 4.5 seconds.
+          Time = 4.5 seconds.
+          The third process to be scheduled would be P1, and it would be executed in the third processor and the turnaround time would be 7.17 seconds.
+          Time = 7.17 seconds.
+          The fourth process to be scheduled would be P3, and it would be executed in the fourth processor and the turnaround time would be 8.29 seconds.
+          Time = 8.29 seconds
+          There are no more processes left to schedule, so our scheduler shuts down.
           
   **Scenario 4:**
   
