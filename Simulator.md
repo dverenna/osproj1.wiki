@@ -1,6 +1,6 @@
 
 
-## Data Storage components:
+## Data Storage Components:
 
     FIFO:
 
