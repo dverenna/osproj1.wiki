@@ -1,7 +1,9 @@
-Overview:
+
 
 Data Storage components:
+
     FIFO:
+
         Ready Queue:
             We used a process queue for our ready queue, since a default queue in C++ uses FIFO, we were able to organize
             our processes by adding them to our queue. Once the processes were added to our queue, they were organized for us!
@@ -90,13 +92,29 @@ Data Storage components:
             one of a setter. 
 
 Pieces of Functionality:
-    There are two main pieces of functionality, which are our two algorithms for the schedulers, FIFO and SJF.
+ 
         FIFO:
-             
+           The first thing our FIFO algorithm does is checks if the current processor is set to our place holder. If it is set to our placeholder, then 
+           the next process is moved from the ready queue into the processor with a placeholder in it. If the algorithm is executing on scenario two, 
+           then there will be a check to see if the processor has enough memory to execute the process. Once this is done, the cycle counter is 
+           incremented by the processors speed, and the current remaining time of the process is calculated. After this, the current remaining time is 
+           decremented by the remaining time clock of the processor. If the processor is not completed at this point, the new remaining time is updated 
+           into the processor. If the process is completed, the end time is calculated and added into the process and the process is put into the result 
+           queue. A placeholder is put back into the processor. Once 40 iterations of this have occurred, the results are printed onto the screen.
 
         SJF:
+           While the 40 processes haven't been completed, the processors check if it has a placeholder in it which means the processor is waiting for a 
+           process to be added. If there is a placeholder in the processor, a process is moved off of the ready queue and into the processor. The process 
+           will be in the front of the ready queue and will have a smaller memory requirement then the processors memory capacity. The next step is to 
+           increment the cycle counter by the processor speed, and get the current remaining time and the process object that is currently being executed 
+           on the CPU. Next the current remaining time is decremented by the clock speed of the processor. If the processor is not complete, then the 
+           processor is updated with the new remaining time, and is executed again for another processor cycle. If the process is complete, the end time 
+           is set in the process, the process is put into the result queue, and the clock is rolled back to the final cycle of the process. We then put a 
+           placeholder in our processor and continue this until we have reached for processes.
 Code Organization:
+
     Our code is organized in three large pieces FIFO, menu, and SJF.
+
         FIFO:
             Within FIFO we initiate the processor speed and the processor memory requirements.
             The next block of code initiates our ready queue, result queue, and our process counter.
