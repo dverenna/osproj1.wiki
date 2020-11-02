@@ -1,32 +1,28 @@
-# SRT Methodology:
-  **Scenarios 1-3:**
+# SJF Methodology:
+  **Scenarios 1 and 3:**
 
-    Process:            Arrival Time:               Service Time:             Memory Requirements:      Priority:
-       P1                     0                          8                           4GB                  3
-       P2                     0                          4                           2GB                  1
-       P3                     0                          9                           5GB                  4
-       P4                     0                          5                           3GB                  2
+    Process:            Arrival Time:          Service Time (cycles/second):    Memory Requirements:   
+       P1                     0                          8                           4GB                  
+       P2                     0                          4                           2GB                  
+       P3                     0                          9                           5GB                  
+       P4                     0                          5                           3GB                  
        
-       As an example of how the shortest remaining time scheduling algorithm works for scenarios 1-3 please look at the above
-       table. The table shows 4 processes that need to be executed by a single processor. For scenarios 1-3, the processes all arrive
+       As an example of how the shortest job first scheduling algorithm works for scenarios 1 and 3 please look at the above
+       table. The table shows 4 processes that need to be executed by a single processor. For scenarios 1 and 3, the processes all arrive
        at a time of 0.
        
        Scenario 1:
-         Each processor has the same speed and memory capacity, so we would not set priority to the higher memory requirements.
-         The first process to be scheduled would be P2, and it would run until completion.
-         The second process to be scheduled would be P4, and it would also run until completion.
-         The third process to be scheduled would be P1, and it would run until completion.
-         The fourth process to be scheduled would be P3, and it would run until completion.
+         Each processor has the same speed and memory capacity.
+         The first process to be scheduled would be P2, and it would run until completion and would have a turnaround time of 1.33 seconds.
+         Time = 1.33 seconds.
+         The second process to be scheduled would be P4, and it would also run until completion and would have a turnaround time of 3.00 seconds.
+         Time = 3.00 seconds.
+         The third process to be scheduled would be P1, and it would run until completion and would have a turnaround time of 5.67 seconds.
+         Time = 5.67 seconds.
+         The fourth process to be scheduled would be P3, and it would run until completion and would have a turnaround time of 8.67 seconds.
+         Time = 8.67 seconds.
+         There are no more processes left to schedule, so our scheduler shuts down.
          
-       Scenario 2:
-          Each processor has the same speed.
-          P1 and P2 processors have a memory capacity of 2GB.
-          P3 processor has a memory capacity of 4GB.
-          P4 processor has a memory capacity of 8GB.
-          
-          We would set priority to the process with the smallest memory requirement, which would allow P2 and P4 to be scheduled
-          before the other two processes with higher memory requirements, this would allow the shortest burst time, along with the smallest
-          memory processes to be executed before the larger burst times and larger memory requirements would be executed.
           
         Scenario 3:
           Each processor has the same memory capacity.
@@ -34,13 +30,19 @@
           P3 is 3Ghz.
           P4 is 4Ghz.
           
-          This would be a similar scenario to scenario 1, since we don't need to worry about our processors running out of memory,
-          and we would want our slowest processor to execute the smallest task, the order would go as stated below:
+          This would be a similar scenario to scenario 1, the only difference is a change in processor speeds.
+          A simple example of this would be to have our four processors execute in the four different processor speeds.
+          The scheduler would produce a similar outcome to below:
           
-         The first process to be scheduled would be P2, and it would run until completion.
-         The second process to be scheduled would be P4, and it would also run until completion.
-         The third process to be scheduled would be P1, and it would run until completion.
-         The fourth process to be scheduled would be P3, and it would run until completion.
+         The first process to be scheduled would be P2, and it would be executed in the first processor and the turnaround time would be 2 seconds.
+         Time = 2 seconds.
+         The second process to be scheduled would be P4, and it would be executed in the second processor and the turnaround time would be 4.5 seconds.
+         Time = 4.5 seconds.
+         The third process to be scheduled would be P1, and it would be executed in the third processor and the turnaround time would be 7.17 seconds.
+         Time = 7.17 seconds.
+         The fourth process to be scheduled would be P3, and it would be executed in the fourth processor and the turnaround time would be 8.29 seconds.
+         Time = 8.29 seconds
+         There are no more processes left to schedule, so our scheduler shuts down.
           
   **Scenario 4:**
   
@@ -56,8 +58,7 @@
        
        P1 will be scheduled and executed at time 0.
        P4 will be the next to arrive, at time = 3.
-       P1's service time at time = 3 will be 5 and P4's service time will also be 5.
-       For the sake of simplicity, P1 will continue to execute until its service time is finished.
+       P1 will continue to execute until its service time is finished.
        This will bring the algorithm to time = 8.
        At this time, P2, P3, and P4 will be ready to be scheduled.
        P2 is executed next until its finished because it has the lowest service time.
@@ -71,11 +72,9 @@
 
 **Justification:**
 
-  We chose the shortest remaining time scheduling algorithm because of the turnaround time advantage over the other algorithms.
+  We chose the shortest job first scheduling algorithm because of the turnaround time advantage over the other algorithms.
 If we are able to know how long each process takes, which is the case for three of the four scenarios, we are obviously able
-to execute the process with the shortest burst time. In the fourth scenario, it is relatively safe to assume that we will have more
-than one process that will need to be scheduled at a time, and the algorithm will allow the process that has the least remaining burst time
-to be put on the ready queue. This will allow the turnaround time for the shorter processes to be lower
+to execute the process with the shortest burst time. This will allow the turnaround time for the shorter processes to be lower
 and in turn it should bring down the average system turnaround time. 
 
   One of the drawbacks of using this algorithm, at least if we don't address it, is the algorithm ignoring both processor speed
