@@ -54,13 +54,13 @@
 
         Ready Queue:
 
-            We used a priority process queue for our ready queue, since a default queue in C++ uses SJF, we were able to organize
-            our processes by adding them to our queue via shortest service time. Once the processes were added to our queue,
-            they were organized for us!
-
             We used a struct to find the shortest burst, and it contained a Boolean function, which would compare the burst size 
             of two processes. It would return true if the process with a smaller burst time was before the other process that it was compared
-            with.          
+            with.            
+
+            We used a priority process queue for our ready queue, by writing our comparator structure we were able to organize
+            our processes when adding them to our queue via shortest service time. Once the processes were added to our queue,
+            they were organized for us!          
 
             We used the ready queue to determine which process would be sent to a processor next.
         
@@ -109,10 +109,10 @@
  
         FIFO:
 
-           The first thing our FIFO algorithm does is checks if the current processor is set to our place holder. If it is set to our placeholder, then 
+           The first thing our FIFO algorithm does is checks if the current processor is set to our placeholder. If it is set to our placeholder, then 
            the next process is moved from the ready queue into the processor with a placeholder in it. If the algorithm is executing on scenario two, 
            then there will be a check to see if the processor has enough memory to execute the process. Once this is done, the cycle counter is 
-           incremented by the processors speed, and the current remaining time of the process is calculated. After this, the current remaining time is 
+           incremented based on processor speed, and the current remaining time of the process is calculated. After this, the current remaining time is 
            decremented by the remaining time clock of the processor. If the processor is not completed at this point, the new remaining time is updated 
            into the processor. If the process is completed, the end time is calculated and added into the process and the process is put into the result 
            queue. A placeholder is put back into the processor. Once 40 iterations of this have occurred, the results are printed onto the screen.
