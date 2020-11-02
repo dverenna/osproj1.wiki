@@ -67,8 +67,10 @@
           P3                Not Executable          Not Executable           Not Executable             Executable
           P4                Not Executable           Executable               Executable                Executable
 
-     As you can see from the table above, there are processes that can not be executed in some of the processors. So the process would have to be skipped 
-     and wait until a processor that has enough memory capacity to run the process is available.
+      As you can see from the table above, there are processes that can not be executed in some of the processors. So the process would have to be 
+      skipped and wait until a processor that has enough memory capacity to run the process is available. If a process has a smaller service time, but 
+      has a large memory requirement, then it may have to wait, and SJF would execute the next process that has the smallest service time and a small 
+      enough memory requirement which would allow the processor to execute the process.
 
   **Scenario 4:**
   
