@@ -18,7 +18,7 @@ The project can be broken down into smaller parts, the scheduler, the processes,
     1.
         All four processors have the speed of 3GHZ and a memory capacity of 8GB.
         All 40 processes are known ahead of time.
-        In this scenario, there we don't have to check if the processor has enough memory to execute a process
+        In this scenario, we don't have to check if the processor has enough memory to execute a process
         in a single cycle.
         We also don't need to worry about varying processor speed and which process should be prioritized over the other due to processor speed.
       
@@ -37,8 +37,7 @@ The project can be broken down into smaller parts, the scheduler, the processes,
         P3 has a speed of 3Ghz.
         P4 has a speed of 4Ghz.
         All 40 processes are known ahead of time.
-        This scenario is the opposite of scenario number 2. We don't need to check if the processor 
-        has enough memory per task. To account for different processor speeds we need to add a multiplier to our turnaround time.
+        This scenario is the opposite of scenario number 2. We don't need to check if the processor has enough memory per task. However, account for different processor speeds we need alter how we decrement the burst time.
 
       4.
         All four processors have the same speed of 3Ghz.
