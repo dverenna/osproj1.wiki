@@ -61,7 +61,7 @@
     P4 has a memory capacity of 8GB.
 
     To show how memory capacity of a processor affects the execution, please check the table below:
-      <u>Process:<u>      <u>Processor #1:<u>     <u>Processor #2:<u>       <u>Processor #3:<u>       <u>Processor #4:<u>               
+        Process:             Processor #1:           Processor #2:            Processor #3:             Processor #4:             
           P1                Not Executable          Not Executable             Executable                Executable
           P2                Executable               Executable                Executable                Executable
           P3                Not Executable          Not Executable           Not Executable              Executable
