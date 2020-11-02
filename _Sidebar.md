@@ -1,11 +1,13 @@
 # Overview
   [Home](Home)
   
-  [Results](Results)
+  [FIFO Methodology](FIFO-Methodology)
+
+  [SJF Methodology](SJF-Methodology)
 
 # Testing
   [Simulator](Simulator)
 
-  [SJF Methodology](SJF-Methodology)
+  [Results](Results)
 
-  [FIFO Methodology](FIFO-Methodology)
+  
