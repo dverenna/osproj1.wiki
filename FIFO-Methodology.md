@@ -44,7 +44,34 @@
          The fourth process to be scheduled would be P4,and it would be executed by the fourth processor, the turnaround time would be 10.25 seconds.
          Time = 10.25 seconds.
          There are no more processes to be scheduled, so the scheduler shuts down.
-          
+
+  **Scenario 2:**
+
+    Process:            Arrival Time:          Service Time (cycles/second):    Memory Requirements:   
+       P1                     0                          8                           4GB                  
+       P2                     0                          4                           2GB                  
+       P3                     0                          9                           5GB                  
+       P4                     0                          5                           3GB   
+
+    Scenario 2 is different from the other scenarios because a processor won't be able to run a process if the processor doesn't have the memory 
+    capacity. 
+    All four processors have a speed of 3GHz.
+    P1 and P2 have a memory capacity of 2GB.
+    P3 has a memory capacity of  4GB.
+    P4 has a memory capacity of 8GB.
+
+    To show how memory capacity of a processor affects the execution, please check the table below:
+        Process:             Processor #1:           Processor #2:            Processor #3:             Processor #4:             
+          P1                Not Executable          Not Executable            Executable                Executable
+          P2                 Executable              Executable               Executable                Executable
+          P3                Not Executable          Not Executable           Not Executable             Executable
+          P4                Not Executable           Executable               Executable                Executable
+
+     As you can see from the table above, there are processes that can not be executed in some of the processors. So the process would have to be skipped 
+     and wait until a processor that has enough memory capacity to run the process is available. If a process has a smaller arrival time, but has a large 
+     memory requirement, then it may have to wait, and FIFO would execute the next process that has the smallest arrival time and a small enough memory 
+     requirement which would allow the processor to execute the process.
+
   **Scenario 4:**
   
       Process:            Arrival Time:               Service Time:             Memory Requirements:    
