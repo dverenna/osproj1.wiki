@@ -62,10 +62,13 @@
 
     To show how memory capacity of a processor affects the execution, please check the table below:
         Process:             Processor #1:           Processor #2:            Processor #3:             Processor #4:             
-          P1                Not Executable          Not Executable             Executable                Executable
-          P2                Executable               Executable                Executable                Executable
-          P3                Not Executable          Not Executable           Not Executable              Executable
-          P4                Not Executable           Executable                Executable                Executable
+          P1                Not Executable          Not Executable            Executable                Executable
+          P2                 Executable              Executable               Executable                Executable
+          P3                Not Executable          Not Executable           Not Executable             Executable
+          P4                Not Executable           Executable               Executable                Executable
+
+     As you can see from the table above, there are processes that can not be executed in some of the processors. So the process would have to be skipped 
+     and wait until a processor that has enough memory capacity to run the process is available.
 
   **Scenario 4:**
   
