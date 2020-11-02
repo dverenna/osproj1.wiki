@@ -44,6 +44,29 @@
           Time = 8.29 seconds
           There are no more processes left to schedule, so our scheduler shuts down.
           
+
+  **Scenario 2:**
+
+    Process:            Arrival Time:          Service Time (cycles/second):    Memory Requirements:   
+       P1                     0                          8                           4GB                  
+       P2                     0                          4                           2GB                  
+       P3                     0                          9                           5GB                  
+       P4                     0                          5                           3GB   
+
+    Scenario 2 is different from the other scenarios because a processor won't be able to run a process if the processor doesn't have the memory 
+    capacity. 
+    All four processors have a speed of 3GHz.
+    P1 and P2 have a memory capacity of 2GB.
+    P3 has a memory capacity of  4GB.
+    P4 has a memory capacity of 8GB.
+
+    To show how memory capacity of a processor affects the execution, please check the table below:
+      <u>Process:<u>      <u>Processor #1:<u>     <u>Processor #2:<u>       <u>Processor #3:<u>       <u>Processor #4:<u>               
+          P1                Not Executable          Not Executable             Executable                Executable
+          P2                Executable               Executable                Executable                Executable
+          P3                Not Executable          Not Executable           Not Executable              Executable
+          P4                Not Executable           Executable                Executable                Executable
+
   **Scenario 4:**
   
       Process:            Arrival Time:               Service Time:             Memory Requirements:    
