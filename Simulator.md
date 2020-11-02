@@ -1,6 +1,6 @@
 
 
-Data Storage components:
+## Data Storage components:
 
     FIFO:
 
@@ -105,7 +105,7 @@ Data Storage components:
             We also created getters/setters which made the processes mutable. Once we needed data updated in our process we would use 
             one of a setter. 
 
-Pieces of Functionality:
+## Pieces of Functionality:
  
         FIFO:
 
@@ -129,7 +129,7 @@ Pieces of Functionality:
            placeholder in our processor and continue this until we have reached for processes.
 
 
-Code Organization:
+## Code Organization:
 
     Our code is organized in three large pieces FIFO, menu, and SJF.
 
