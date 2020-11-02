@@ -6,6 +6,6 @@
 # Testing
   [Simulator](Simulator)
 
-  [SFJ Methodology](SFJ-Methodology)
+  [SJF Methodology](SJF-Methodology)
 
   [FIFO Methodology](FIFO-Methodology)
