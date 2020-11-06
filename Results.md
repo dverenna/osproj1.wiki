@@ -55,25 +55,25 @@
 
 * ## Scenario 1
 
-  ![FIFO vs SJF Scenario 1](Scenario1.png)
+  ![FIFO vs SJF Scenario 1](https://user-images.githubusercontent.com/37427435/98414837-16f8b980-204a-11eb-88ca-0c767c71f51a.png)
 
   As illustrated by the graphs, SJF had dramatically lower average wait times (blue) and turnaround times (red) than FIFO. Additionally, the average turnaround time for SJF is actually lower than the average wait time of FIFO.
 
 * ## Scenario 2
 
-  ![FIFO vs SJF Scenario 2](Scenario2.png)
+  ![FIFO vs SJF Scenario 2](https://user-images.githubusercontent.com/37427435/98414871-26780280-204a-11eb-89ee-2cefe17a1864.png)
  
   The graph for scenario 2 was overall quite similar to that of scenario 1. The one major takeaway from this graph is that SJF's scenario 2 average turnaround and wait times are actually quite close to the turnaround and wait times of FIFO in scenario 1. Additionally, the gap between turnaround and wait times are closer in scenario 2 than they are in scenario 1. 
 
 * ## Scenario 3
 
-  ![FIFO vs SJF Scenario 3](Scenario3.png)
+  ![FIFO vs SJF Scenario 3](https://user-images.githubusercontent.com/37427435/98414908-355eb500-204a-11eb-99cf-ab353d51ba55.png)
   
   Scenario 3's graph plays out similarly to the graphs of the other prior scenarios. Scenario 3 overall was shorter than scenario 2, but still longer than scenario 2. The gap between wait time and turnaround time are similar to that of scenario 1.
 
 * ## Scenario 4
 
-  ![FIFO vs SJF Scenario 4](Scenario4.png)
+  ![FIFO vs SJF Scenario 4](https://user-images.githubusercontent.com/37427435/98414933-3f80b380-204a-11eb-986d-81d82f5befc2.png)
 
   While scenario 4's graph displays the same trends overall as the other three graphs, one interesting thing was that scenario 4 actually lead to a reduction in average turnaround time for FIFO but a slight increase in time for SJF. This is most likely due to the fact that FIFO more easily adapts to receiving new processes, while SJF might end up making decisions that are not the best overall even if they are the best currently. Despite this difference in turnaround times wait times between scenario 1 and 4 look quite similar. 
         
